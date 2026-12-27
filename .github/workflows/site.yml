@@ -12,7 +12,7 @@ concurrency:
   group: pages
 
 env:
-  VERSION: f1d685bcf607c904f0c6fb385e8048974a2bc8b0   # BentoPDF v2.8.12
+  VERSION: f1d685bcf607c904f0c6fb385e8048974a2bc8b0
 
 jobs:
   build:
